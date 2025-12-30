@@ -1,0 +1,374 @@
+body{
+  margin:0;
+  font-family:Tahoma, Arial;
+  background:; /* خلفية بيضاء */
+  color:; /* نص رمادي غامق */
+  line-height:1.9;
+}
+
+header{
+  background:#2c2c2c; /* رمادي غامق */
+  text-align:center;
+  padding:50px 20px;
+  color:#ffffff;
+}
+
+header h1{
+  font-size:36px;
+}
+
+header p{
+  font-size:18px;
+}
+
+.buttons a{
+  display:inline-block;
+  margin:10px;
+  padding:12px 25px;
+  color:#fff;
+  text-decoration:none;
+  border-radius:6px;
+  font-size:17px;
+}
+
+.call{ background:#007bff; }      /* أزرق */
+.whatsapp{ background:#25D366; } /* أخضر */
+
+.section{
+  padding:60px 20px;
+  max-width:1000px;
+  margin:auto;
+  background:#ffffff; /* خلفية بيضاء لكل قسم عادي */
+}
+
+.gray{
+  background:#3a3a3a; /* رمادي غامق */
+  color:#ffffff; /* نص أبيض */
+}
+
+.section h2{
+  font-size:28px;
+  margin-bottom:20px;
+}
+
+.section p{
+  font-size:18px;
+  color:#2c2c2c; /* نص رمادي غامق على الخلفية البيضاء */
+}
+
+.gray p{
+  color:#ffffff; /* نص أبيض على الخلفية الرمادية */
+}
+
+.section img{
+  width:100%;
+  max-width:500px;
+  display:block;
+  margin:30px auto;
+  border-radius:12px;
+  box-shadow: 0 8px 20px rgba(128,128,128,0.4); /* ظل رمادي فاتح */
+}
+
+ul{ list-style:none; padding:0; }
+ul li{
+  font-size:18px;
+  margin:8px 0;
+  color:#2c2c2c; /* رمادي غامق للنصوص */
+}
+
+.gray ul li{
+  color:#ffffff; /* أبيض داخل الأقسام الرمادية */
+}
+
+iframe{
+  width:100%;
+  height:350px;
+  border:0;
+  border-radius:12px;
+  box-shadow: 0 8px 20px rgba(128,128,128,0.4); /* ظل للخرائط */
+}
+
+footer{
+  background:#2c2c2c; /* رمادي غامق */
+  text-align:center;
+  padding:40px 20px;
+  color:#ffffff;
+}
+
+.copy{
+  margin-top:15px;
+  font-size:14px;
+  color:#ccc;
+}
+
+
+
+
+.image-grid{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:20px;
+  margin-top:30px;
+}
+.image-grid{
+  display:flex;
+  flex-direction:column; /* ترتيب الصور تحت بعض */
+  gap:20px;
+  margin-top:30px;
+  align-items:center;
+}
+
+.image-item{
+  width:220px; /* حجم ثابت للصور مع الإطار */
+  text-align:center;
+  border: 2px solid #bbbbbb; /* إطار رمادي فاتح */
+  border-radius:12px;
+  padding:10px;
+  background:#ffffff; /* خلفية بيضاء للإطار */
+}
+
+.image-item img{
+  width:100%;
+  height:auto;
+  border-radius:8px;
+  box-shadow: 0 5px 15px rgba(128,128,128,0.3);
+  cursor:pointer;
+  transition: transform 0.3s;
+}
+
+.image-item img:hover{
+  transform: scale(1.05);
+}
+
+.specs{
+  margin-top:10px;
+  font-size:16px;
+  color:#000000; /* نص أسود داخل الإطار الأبيض */
+}
+
+
+
+
+
+
+
+
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.4);
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  width: 90%;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 25px;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.call {
+  background: #007bff;
+}
+
+.whatsapp {
+  background: #25d366;
+}
+
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  display: block;
+}
+
+.whatsapp-float svg {
+  width: 60px; /* حجم اللوجو */
+  height: 60px;
+  transition: transform 0.3s; /* حركة خفيفة لو عايز تأثير */
+}
+
+.whatsapp-float:hover svg {
+  transform: scale(1.1); /* يكبر شويه عند المرور عليه */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.more-btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:14px 30px;
+  background:#3a3a3a; /* رمادي غامق */
+  color:#ffffff;
+  text-decoration:none;
+  font-size:18px;
+  border-radius:50px;
+  transition:0.3s;
+}
+
+.more-btn:hover{
+  background:#2c2c2c;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* أنيميشن عند فتح الصفحة */
+.fade-up{
+  opacity:0;
+  transform: translateY(40px);
+  animation: fadeUp 1s ease forwards;
+}
+
+.fade-down{
+  opacity:0;
+  transform: translateY(-40px);
+  animation: fadeDown 1s ease forwards;
+}
+
+/* تأخير بسيط عشان يطلع شكل شيك */
+.fade-up{
+  animation-delay:0.3s;
+}
+
+@keyframes fadeUp{
+  to{
+    opacity:1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown{
+  to{
+    opacity:1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+.more-center{
+  text-align:center; /* يخلي الزر في النص */
+  margin:40px 0;
+}
+
+.more-btn{
+  display:inline-block;
+  padding:16px 40px;
+  background:#3a3a3a; /* رمادي غامق */
+  color:#ffffff;
+  text-decoration:none;
+  font-size:20px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.more-btn:hover{
+  background:#2c2c2c;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.back-center{
+  text-align:center;
+  margin:30px 0;
+}
+
+.back-btn{
+  display:inline-block;
+  padding:14px 34px;
+  background:#2c2c2c; /* رمادي غامق */
+  color:#ffffff;
+  text-decoration:none;
+  font-size:18px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.back-btn:hover{
+  background:#3a3a3a;
+  transform: translateY(-2px);
+}
